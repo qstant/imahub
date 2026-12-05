@@ -1,0 +1,10 @@
+{
+  "schema": "imahub-guard-v1",
+  "version": "v2.1.2",
+  "build_time": "2026-12-05T01:36:16Z",
+  "build_id": "20261205013616",
+  "bin_sha256": "81e0cc21c111bf19c6f3c523dada1fb5434aeb26c7ae3021dcc74313b169d83a",
+  "bin_size": 7147680,
+  "signature": "72ofnWn6v7b3qtNyCiLPn3F9x1NZCgyjDmgc+8040JZVJlrASF0t1a/MhPQgT1veSCDGJKIFaJ88u99VDzfCBw==",
+  "guard_ver": "guard-v1.0"
+}
