@@ -1,4 +1,7 @@
-# imahub — 个人 Agent / 个人 AI 的永久知识库（存/取/用/搜一体）
+# imahub
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Release](https://img.shields.io/github/v/release/qstant/imahub)](https://github.com/qstant/imahub/releases) [![Go](https://img.shields.io/badge/Go-1.21%2B-00ADD8?logo=go)](https://go.dev/) [![Platform](https://img.shields.io/badge/platform-linux%20amd64%20%7C%20arm64-lightgrey)](https://github.com/qstant/imahub)
+
 
 > Go 编写，单二进制、零运行时依赖；支持 linux-amd64 / linux-arm64。
 > 命令简写 `imahub`。用途：为个人 Agent / 个人 AI 打造的云端永久知识库——存/取/用/搜一体，数据留在云上、不在临时沙箱。v2.0.0 起由 imaup 改名并扩展全功能；v2.0.1 经沙箱实战修复 tree mid 与单文件上传；v2.1.1 补笔记归类并实战验证组织管理全操作。
@@ -49,7 +52,7 @@ bash build.sh
 imahub version
 ```
 
-命令 `imahub` 已安装到 `工具区/bin/`。帮助里同时支持中文别名（`转换`、`格式`、`体检`）。
+二进制位于仓库 `bin/` 目录，可自行将其加入 PATH。帮助里同时支持中文别名（`转换`、`格式`、`体检`）。
 
 ---
 
@@ -332,3 +335,12 @@ bash <toolchain>/ima上传工具/run_daemon.sh /你的目录 我的资料 status
 - 文件归类：dir+mkdir 建夹 → mv 批量移动 → tree 验证。
 - 笔记归类：`ima new <标题> <内容|@文件> <folder_id>` 新建即归入指定笔记本（folder_id 用 `ima books` 查）。
 - 建新知识库/新笔记本：官方 OpenAPI 无对应接口（仅 ima 客户端可建），属平台边界非工具缺陷。
+
+---
+
+## 社区与治理
+
+- [CHANGELOG](CHANGELOG.md) — 版本变更记录（Keep a Changelog / SemVer）
+- [CONTRIBUTING](CONTRIBUTING.md) — 贡献与分支规范
+- [SECURITY](SECURITY.md) — 安全策略与漏洞报告
+- [CODE_OF_CONDUCT](CODE_OF_CONDUCT.md) — 行为准则
